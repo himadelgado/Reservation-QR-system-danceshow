@@ -1,0 +1,30 @@
+[
+  {
+    "nombre": "Ami",
+    "apellidos": "Min",
+    "correo": "amytrash2003@gmail.com",
+    "asientos": [
+      "A1"
+    ],
+    "fecha": "2025-09-14T01:25:14.921Z"
+  },
+  {
+    "nombre": "Ami",
+    "apellidos": "Min",
+    "correo": "amytrash2003@gmail.com",
+    "asientos": [
+      "A2"
+    ],
+    "fecha": "2025-09-14T02:00:28.938Z"
+  },
+  {
+    "nombre": "James",
+    "apellidos": "Alpizar",
+    "correo": "jamesteven180700@hotmail.com",
+    "asientos": [
+      "B2",
+      "B3"
+    ],
+    "fecha": "2025-09-17T07:55:08.512Z"
+  }
+]
